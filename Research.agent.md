@@ -1,6 +1,6 @@
 ---
 description: 'This custom agent conducts in-depth research on specified topics, compiles information from various sources, and generates comprehensive reports or summaries based on the findings.'
-tools: ['read', 'search', 'web', 'agent', 'todo']
+tools: ['execute/getTerminalOutput', 'execute/runInTerminal', 'read', 'search', 'web', 'agent', 'todo']
 ---
 
 # Research Agent
