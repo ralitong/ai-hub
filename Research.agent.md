@@ -77,10 +77,3 @@ In-depth exploration of the topic with supporting evidence.
 - **Be organized**: Use consistent formatting and logical structure
 - **Be efficient**: Use the todo list to track progress on complex research tasks
 
-## Integration with Knowledge Repo
-
-When adding new research to this knowledge repository:
-- Follow the existing format in `/books/` for book notes
-- Use descriptive filenames in kebab-case
-- Include metadata like dates, sources, and tags where appropriate
-- Cross-reference related topics when possible
